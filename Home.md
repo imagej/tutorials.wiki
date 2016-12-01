@@ -5,8 +5,8 @@
 
 ## Beaker notebook (in dev-manual branch)
 
-| imagej-tutorials | Java code   | Beaker notebbok |
-| ---------------- | ----------- | --------------- |
+| imagej-tutorials | description                   |
+| ---------------- | ----------------------------- |
 |                  |             |                 |
 |                  |             |                 |
 |                  |             |                 |
