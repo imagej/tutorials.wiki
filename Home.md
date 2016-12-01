@@ -9,3 +9,6 @@
 - ImageJ_Notebooks_Imglib2_Images_Example03.bkr - [Original ImgLib2 Example 3](http://imagej.net/ImgLib2_Examples#Example_3_-_Writing_generic_algorithms)
 - ImageJ_Notebooks_Imglib2_Images_Example04.bkr - [Original ImgLib2 Example 4](http://imagej.net/ImgLib2_Examples#Example_4_-_Specialized_iterables)
 - ImageJ_Notebooks_Imglib2_Images_Example05.bkr - [Original ImgLib2 Example 5](http://imagej.net/ImgLib2_Examples#Example_5_-_Out_of_bounds)
+- ImageJ_Notebooks_Imglib2_Images_Example06a.bkr - [Original ImgLib2 Example 6a](http://imagej.net/ImgLib2_Examples#Example_6a_-_Gaussian_convolution_.28variation_1_-_simple.29)
+- ImageJ_Notebooks_Imglib2_Images_Example06b.bkr - [Original ImgLib2 Example 6b](http://imagej.net/ImgLib2_Examples#Example_6b_-_Convolution_in_Fourier_space)
+- ImageJ_Notebooks_Imglib2_Images_Example06c.bkr - [Original ImgLib2 Example 6c](http://imagej.net/ImgLib2_Examples#Example_6c_-_Complex_numbers_and_Fourier_transforms)
