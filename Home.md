@@ -12,3 +12,4 @@
 - ImageJ_Notebooks_Imglib2_Images_Example06a.bkr - [Original ImgLib2 Example 6a](http://imagej.net/ImgLib2_Examples#Example_6a_-_Gaussian_convolution_.28variation_1_-_simple.29)
 - ImageJ_Notebooks_Imglib2_Images_Example06b.bkr - [Original ImgLib2 Example 6b](http://imagej.net/ImgLib2_Examples#Example_6b_-_Convolution_in_Fourier_space)
 - ImageJ_Notebooks_Imglib2_Images_Example06c.bkr - [Original ImgLib2 Example 6c](http://imagej.net/ImgLib2_Examples#Example_6c_-_Complex_numbers_and_Fourier_transforms)
+- ImageJ_Notebooks_Imglib2_Images_Example07.bkr - [Original ImgLib2 Example 7](http://imagej.net/ImgLib2_Examples#Example_7_-_Interpolation)
