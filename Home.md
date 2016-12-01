@@ -3,7 +3,7 @@
 ## Java code
 
 
-## Beaker notebook
+## Beaker notebook (in dev-manual branch)
 
 | imagej-tutorials | Java code   | Beaker notebbok |
 | ---------------- | ----------- | --------------- |
