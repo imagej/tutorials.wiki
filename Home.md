@@ -17,4 +17,4 @@
 - ImageJ_Notebooks_Ops_Example02.bkr - Illustrates how to use the DoG op [Original Java code](https://github.com/imagej/imagej-tutorials/tree/dev-manual/using-ops-dog)
 - ImageJ_Notebooks_Ops_Example03a.bkr - Illustrates how to create a new op [Original Java code](https://github.com/imagej/imagej-tutorials/blob/dev-manual/create-a-new-op/src/main/java/CreateANewOp.java)
 - ImageJ_Notebooks_Ops_Example03b.bkr - Illustrates how to create an op to display a ramp image [Original Java code](https://github.com/imagej/imagej-tutorials/blob/dev-manual/create-a-new-op/src/main/java/Ramp.java)
-- ImageJ_Notebooks_Ops_Example03c.bkr - [Original Java code](https://github.com/imagej/imagej-tutorials/blob/dev-manual/create-a-new-op/src/main/java/RandomBlobs.java)
+- ImageJ_Notebooks_Ops_Example03c.bkr - Illustrates how to create an op to display a blobs image [Original Java code](https://github.com/imagej/imagej-tutorials/blob/dev-manual/create-a-new-op/src/main/java/RandomBlobs.java)
