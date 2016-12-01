@@ -14,3 +14,4 @@
 - ImageJ_Notebooks_Imglib2_Images_Example06c.bkr - [Original ImgLib2 Example 6c](http://imagej.net/ImgLib2_Examples#Example_6c_-_Complex_numbers_and_Fourier_transforms)
 - ImageJ_Notebooks_Imglib2_Images_Example07.bkr - [Original ImgLib2 Example 7](http://imagej.net/ImgLib2_Examples#Example_7_-_Interpolation)
 - ImageJ_Notebooks_Ops_Example01.bkr - [Original Java code](https://github.com/imagej/imagej-tutorials/tree/dev-manual/using-ops)
+- ImageJ_Notebooks_Ops_Example02.bkr - [Original Java code](https://github.com/imagej/imagej-tutorials/tree/dev-manual/using-ops-dog)
