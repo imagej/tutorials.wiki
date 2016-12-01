@@ -15,3 +15,6 @@
 - ImageJ_Notebooks_Imglib2_Images_Example07.bkr - [Original ImgLib2 Example 7](http://imagej.net/ImgLib2_Examples#Example_7_-_Interpolation)
 - ImageJ_Notebooks_Ops_Example01.bkr - [Original Java code](https://github.com/imagej/imagej-tutorials/tree/dev-manual/using-ops)
 - ImageJ_Notebooks_Ops_Example02.bkr - [Original Java code](https://github.com/imagej/imagej-tutorials/tree/dev-manual/using-ops-dog)
+- ImageJ_Notebooks_Ops_Example03a.bkr - [Original Java code](https://github.com/imagej/imagej-tutorials/blob/dev-manual/create-a-new-op/src/main/java/CreateANewOp.java)
+- ImageJ_Notebooks_Ops_Example03b.bkr - [Original Java code](https://github.com/imagej/imagej-tutorials/blob/dev-manual/create-a-new-op/src/main/java/Ramp.java)
+- ImageJ_Notebooks_Ops_Example03c.bkr - [Original Java code](https://github.com/imagej/imagej-tutorials/blob/dev-manual/create-a-new-op/src/main/java/RandomBlobs.java)
