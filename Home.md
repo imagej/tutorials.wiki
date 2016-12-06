@@ -7,6 +7,7 @@
 - commands-with-preview
 - create-a-new-op
 - create-a-new-plugin-type
+- creating-services
 - custom-preprocessor-plugin
 - execute-commands
 - ij2-image-plus
