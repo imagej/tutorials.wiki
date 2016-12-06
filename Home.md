@@ -1,23 +1,23 @@
 # Welcome to the imagej-tutorials wiki!
 
 ## Java code
-- add-rois
-- add-two-datasets
+- add-rois 
+- add-two-datasets :white_check_mark:
 - call-modern-from-legacy
 - commands-with-preview
-- create-a-new-op
+- create-a-new-op :white_check_mark:
 - create-a-new-plugin-type
 - creating-services
 - custom-preprocessor-plugin
 - execute-commands
 - ij2-image-plus
-- intro-to-imagej-api
+- intro-to-imagej-api :white_check_mark:
 - listen-to-events
-- load-and-display-dataset
+- load-and-display-dataset :white_check_mark:
 - simple-commands
 - tables
-- using-ops-dog
-- using-ops
+- using-ops-dog :white_check_mark:
+- using-ops :white_check_mark:
 - widget-demo
 - working-with-modules
 
