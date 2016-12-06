@@ -1,25 +1,25 @@
 # Welcome to the imagej-tutorials wiki!
 
 ## Java code
-- add-rois 
+- add-rois :negative_squared_cross_mark:
 - add-two-datasets :white_check_mark:
-- call-modern-from-legacy
-- commands-with-preview
+- call-modern-from-legacy :negative_squared_cross_mark:
+- commands-with-preview :negative_squared_cross_mark:
 - create-a-new-op :white_check_mark:
-- create-a-new-plugin-type
-- creating-services
-- custom-preprocessor-plugin
-- execute-commands
-- ij2-image-plus
+- create-a-new-plugin-type :negative_squared_cross_mark:
+- creating-services :negative_squared_cross_mark:
+- custom-preprocessor-plugin :negative_squared_cross_mark:
+- execute-commands :negative_squared_cross_mark:
+- ij2-image-plus :negative_squared_cross_mark:
 - intro-to-imagej-api :white_check_mark:
-- listen-to-events
+- listen-to-events :negative_squared_cross_mark:
 - load-and-display-dataset :white_check_mark:
-- simple-commands
-- tables
+- simple-commands :negative_squared_cross_mark:
+- tables :negative_squared_cross_mark:
 - using-ops-dog :white_check_mark:
 - using-ops :white_check_mark:
-- widget-demo
-- working-with-modules
+- widget-demo :negative_squared_cross_mark:
+- working-with-modules :negative_squared_cross_mark:
 
 :white_check_mark: means this tutorial has already been converted into Beaker notebook. 
 
