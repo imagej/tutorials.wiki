@@ -1,7 +1,24 @@
 # Welcome to the imagej-tutorials wiki!
 
 ## Java code
-
+- add-rois
+- add-two-datasets
+- call-modern-from-legacy
+- commands-with-preview
+- create-a-new-op
+- create-a-new-plugin-type
+- custom-preprocessor-plugin
+- execute-commands
+- ij2-image-plus
+- intro-to-imagej-api
+- listen-to-events
+- load-and-display-dataset
+- simple-commands
+- tables
+- using-ops-dog
+- using-ops
+- widget-demo
+- working-with-modules
 
 ## Beaker notebook (in dev-manual branch)
 - ImageJ_Notebooks_Imglib2_Images_Example01.bkr - [Original ImgLib2 Example 1](http://imagej.net/ImgLib2_Examples#Example_1_-_Opening.2C_creating_and_displaying_images)
