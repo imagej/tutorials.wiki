@@ -20,7 +20,7 @@
 - widget-demo
 - working-with-modules
 
-## Beaker notebook (in dev-manual branch)
+## Beaker notebook (in [dev-manual](https://github.com/imagej/imagej-tutorials/tree/dev-manual/ImageJ_Notebooks) branch)
 - ImageJ_Notebooks_Imglib2_Images_Example01.bkr - [Original ImgLib2 Example 1](http://imagej.net/ImgLib2_Examples#Example_1_-_Opening.2C_creating_and_displaying_images)
 - ImageJ_Notebooks_Imglib2_Images_Example02.bkr - [Original ImgLib2 Example 2](http://imagej.net/ImgLib2_Examples#Example_2_-_How_to_use_Cursor.2C_RandomAccess_and_Type)
 - ImageJ_Notebooks_Imglib2_Images_Example03.bkr - [Original ImgLib2 Example 3](http://imagej.net/ImgLib2_Examples#Example_3_-_Writing_generic_algorithms)
