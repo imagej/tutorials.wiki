@@ -14,6 +14,7 @@
 - intro-to-imagej-api :white_check_mark:
 - listen-to-events :negative_squared_cross_mark:
 - load-and-display-dataset :white_check_mark:
+- minimal-ij2-plugin :negative_squared_cross_mark:
 - simple-commands :negative_squared_cross_mark:
 - tables :negative_squared_cross_mark:
 - using-ops-dog :white_check_mark:
