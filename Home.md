@@ -9,7 +9,7 @@
 - create-a-new-plugin-type :negative_squared_cross_mark:
 - creating-services :negative_squared_cross_mark:
 - custom-preprocessor-plugin :negative_squared_cross_mark:
-- execute-commands :negative_squared_cross_mark:
+- execute-commands :white_check_mark:
 - ij2-image-plus :negative_squared_cross_mark:
 - intro-to-imagej-api :white_check_mark:
 - listen-to-events :negative_squared_cross_mark:
